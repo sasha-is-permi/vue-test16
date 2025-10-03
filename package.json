@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "predeploy": "npm run build && cp dist/index.html dist/404.html",
     "deploy": "gh-pages -d dist -b gh-pages",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit -p tsconfig.json"

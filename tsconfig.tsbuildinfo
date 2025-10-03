@@ -1,0 +1,1 @@
+{"root":["./src/app.vue","./src/main.ts","./src/components/accountform.vue","./src/components/accountitem.vue","./src/components/accountlist.vue","./src/stores/accountsstore.ts"],"version":"5.9.3"}
